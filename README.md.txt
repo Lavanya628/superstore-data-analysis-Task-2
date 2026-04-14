@@ -5,7 +5,13 @@ This project performs Exploratory Data Analysis (EDA), SQL querying, and Power B
 
 ## 🛠 Tools Used
 - Python (Pandas, Matplotlib, Seaborn)
-- MySQL
+- MySQL(What are the top 5 products by sales?
+Which region generates highest profit?
+What is the monthly sales trend?
+Which category gives maximum profit?
+Does discount affect profit negatively?
+Which segment buys the most?
+Which state has highest sales?) these are the sql questions
 - Power BI
 
 ## 📊 Key Insights
